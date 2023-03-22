@@ -1,6 +1,6 @@
-Welcome to the Pillow wiki!
+Welcome to the Zilloh wiki!
 
-# Pillow Proposal (Working Title)
+# Zilloh Proposal (Working Title)
 
 + [MVP List](https://github.com/stevenpaalz/Pillow/wiki/MVP-List)
 + [Database Schema](https://github.com/stevenpaalz/Pillow/wiki/Database-Schema)
