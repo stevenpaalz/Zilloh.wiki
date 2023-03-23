@@ -33,8 +33,11 @@
 | `num_baths`   | integer   | not null                       |
 | `square_feet` | integer   | not null                       |
 | `description` | text      |                                |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * index on `lister_id`
+* `lister_id` references `users`
 * index on `address`, unique: true
 * index on zipcode
 * index on price
@@ -42,4 +45,16 @@
 
 ## `favorites`
 
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | bigint    | not null, primary key          |
+| `user_id`    | bigint    | not null, indexed, foreign key |
+| `listing_id` | bigint    | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `user_id`
+* `user_id` references `users`
+* index on `listing_id`
+* `listing_id` references `listings`
 
