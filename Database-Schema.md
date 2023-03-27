@@ -33,6 +33,7 @@
 | `num_baths`   | integer   | not null                       |
 | `square_feet` | integer   | not null                       |
 | `description` | text      |                                |
+| `sale_type`   | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
