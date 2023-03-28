@@ -18,24 +18,25 @@
 
 ## `listings`
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | bigint    | not null, primary key          |
-| `lister_id`   | bigint    | not null, indexed, foreign key |
-| `address`     | string    | not null, indexed, unique      |
-| `unit_number` | string    |                                |
-| `city`        | string    | not null                       |
-| `state`       | string    | not null                       |
-| `zipcode`     | integer   | not null, indexed              |
-| `price`       | integer   | not null, indexed              |
-| `home_type`   | string    | not null                       |
-| `num_beds`    | integer   | not null                       |
-| `num_baths`   | integer   | not null                       |
-| `square_feet` | integer   | not null                       |
-| `description` | text      |                                |
-| `sale_type`   | text      | not null                       |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | bigint    | not null, primary key          |
+| `lister_id`      | bigint    | not null, indexed, foreign key |
+| `street_number`  | integer   | not null                       |
+| `street_address` | string    | not null                       |
+| `unit_number`    | string    |                                |
+| `city`           | string    | not null                       |
+| `state`          | string    | not null                       |
+| `zipcode`        | integer   | not null, indexed              |
+| `price`          | integer   | not null, indexed              |
+| `home_type`      | string    | not null                       |
+| `num_beds`       | integer   | not null                       |
+| `num_baths`      | integer   | not null                       |
+| `square_feet`    | integer   | not null                       |
+| `description`    | text      |                                |
+| `sale_type`      | text      | not null                       |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
 
 * index on `lister_id`
 * `lister_id` references `users`
