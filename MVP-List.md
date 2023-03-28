@@ -34,10 +34,7 @@ Zilloh, a Zillow clone, is a mock home/apartment finding tool that allows home o
 
 ### Bonus
 
-#### 1. Ask a Question (TBD)
-@steve unclear what this is?
-
-#### 2. Messages (TBD)
+#### 1. Messages (TBD)
 * Users can send a message to the owner of a listing
 * Users can input their name, contact information, and a message body in a message form to send
 * Users can receive messages from other users via websockets
