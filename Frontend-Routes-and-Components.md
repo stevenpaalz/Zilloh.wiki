@@ -13,6 +13,7 @@
 * `listings/?searchQuery`
   * `ListingIndex`
     * `ListingIndexItem`
+  * `GoogleMap`
 * `listings/:listingId`
   * `ListingShow`
 * `favorites`
