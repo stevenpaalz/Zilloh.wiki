@@ -1,5 +1,7 @@
 Welcome to the Zilloh wiki!
 
+<Placehold for link to live page>
+
 # Zilloh Proposal
 
 + [MVP List](https://github.com/stevenpaalz/Pillow/wiki/MVP-List)
