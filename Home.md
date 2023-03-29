@@ -1,6 +1,6 @@
 Welcome to the Zilloh wiki!
 
-<Placehold for link to live page>
+_Placehold for link to live page_
 
 # Zilloh Proposal
 
