@@ -1,1 +1,24 @@
-Frontend Routes and Components
+## Frontend Routes
+* `/`
+  * `splash`
+  * `ListingIndex`
+    * `ListingIndexItem`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `listings`
+  * `ListingIndex`
+    * `ListingIndexItem`
+* `listings/?searchQuery`
+  * `ListingIndex`
+    * `ListingIndexItem`
+* `listings/:listingId`
+  * `ListingShow`
+* `favorites`
+  * `FavoriteIndex`
+    * `FavoriteIndexItem`
+* `listings/new`
+  * `ListingForm`
+* `listings/:listingId/edit`
+  * `ListingForm`
