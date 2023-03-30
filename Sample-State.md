@@ -21,10 +21,10 @@
                 state: "NY",
                 zipcode: "10001",
                 price: 1000000,
-                home_type: "apartment",
-                num_beds: 2,
-                num_baths: 1.5,
-                square_feet: 1000,
+                homeType: "apartment",
+                numBeds: 2,
+                numBaths: 1.5,
+                squareFeet: 1000,
                 saleType: "sale",
                 description: "lovely east village apartment for sale"
             },
@@ -47,13 +47,13 @@
         favorites: {
             1: {
                 id: 1,
-                user_id: 1,
-                listing_id: 7
+                userId: 1,
+                listingId: 7
             },
             2: {
                 id: 2,
-                user_id: 2,
-                listing_id: 7
+                userId: 2,
+                listingId: 7
             }
         }
     }
