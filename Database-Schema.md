@@ -30,11 +30,13 @@
 | `zipcode`        | integer   | not null, indexed              |
 | `price`          | integer   | not null, indexed              |
 | `home_type`      | string    | not null                       |
-| `num_beds`       | integer   | not null                       |
-| `num_baths`      | integer   | not null                       |
+| `num_beds`       | decimal   | not null                       |
+| `num_baths`      | decimal   | not null                       |
 | `square_feet`    | integer   | not null                       |
 | `description`    | text      |                                |
-| `sale_type`      | text      | not null                       |
+| `sale_type`      | string    | not null                       |
+| `air_con`        | string    |                                |
+| `year_built`     | integer   | not null                       |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
