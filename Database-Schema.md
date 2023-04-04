@@ -42,7 +42,6 @@
 
 * index on `lister_id`
 * `lister_id` references `users`
-* index on `address`, unique: true
 * index on zipcode
 * index on price
 * `belongs_to lister`
