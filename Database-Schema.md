@@ -36,6 +36,8 @@
 | `description`    | text      |                                |
 | `sale_type`      | string    | not null                       |
 | `air_con`        | string    |                                |
+| `latitude`       | string    |                                |
+| `longitude`      | string    |                                |
 | `year_built`     | integer   | not null                       |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
